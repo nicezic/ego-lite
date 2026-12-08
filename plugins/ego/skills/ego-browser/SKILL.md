@@ -30,6 +30,8 @@ and read the rest.
   the steps for your operating system:
   [macOS](references/install-macos.md) or
   [Windows](references/install-windows.md).
+- [Use ego lite from WSL](references/install-wsl.md) — read when you run in
+  WSL and ego lite runs on Windows: setup and the path rules for scripts.
 - [Clearing cookies, cache, and storage](references/clearing-state.md) — read
   before clearing any cookie, cache, or storage; some clears reach the whole
   browser profile.
